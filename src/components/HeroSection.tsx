@@ -4,28 +4,28 @@ import { useEffect, useState } from "react";
 
 const HERO_SLIDES = [
   {
-    image: "/slider1.jpg",
-    title: "Engineering Excellence.",
+    image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1920&q=80",
+    title: "You Dream, We Make It Happen!",
     description:
-      "Delivering premium well services, NDT, and pipeline support for Africa's leading energy operators.",
-    primaryCta: "Explore Capabilities",
-    secondaryCta: "View Safety Records",
+      "Luxury Construction · Renovation · Interior Design. Lagos & Nationwide.",
+    primaryCta: "Book A Free Consultation",
+    secondaryCta: "View Portfolio",
   },
   {
-    image: "/slider2.jpg",
-    title: "Safer pipelines start here.",
+    image: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1920&q=80",
+    title: "Premium Design + Build For Elevated Living",
     description:
-      "Advanced inspection and integrity solutions across Africa for every critical asset.",
-    primaryCta: "Discover Services",
-    secondaryCta: "View Safety Records",
+      "We pride ourselves on being the trusted partner for discerning clients who demand excellence.",
+    primaryCta: "Schedule Consultation",
+    secondaryCta: "View Our Work",
   },
   {
     image: "/slider3.jpg",
-    title: "Trusted energy partners.",
+    title: "Expert Craftsmanship. Transparent Partnership.",
     description:
-      "Precision maintenance, commissioning, and emergency response for high-value operations.",
-    primaryCta: "See Our Expertise",
-    secondaryCta: "View Safety Records",
+      "Decades of combined experience delivering premium construction with meticulous attention to every detail.",
+    primaryCta: "Get A Quote",
+    secondaryCta: "View Portfolio",
   },
 ];
 

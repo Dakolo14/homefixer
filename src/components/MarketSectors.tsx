@@ -1,38 +1,39 @@
 const SERVICES = [
-  { title: "Well Services", href: "/services/well-services" },
-  { title: "Valves Supply", href: "/services/valves-supply" },
-  { title: "NDT Services", href: "/services/ndt-services" },
-  { title: "Tank Cleaning & Rehabilitation", href: "/services/tank-cleaning" },
-  { title: "Technical Manpower Services", href: "/services/technical-manpower" },
-  { title: "Procurement Solutions", href: "/services/procurement-solutions" },
-  { title: "Rig Provision Services", href: "/services/rig-provision" },
-  { title: "Drilling Tools & Equipment", href: "/services/drilling-tools" },
-  { title: "Corrosion Monitoring Services", href: "/services/corrosion-monitoring" },
+  { title: "Luxury Residential Construction", href: "/services/residential-construction" },
+  { title: "Commercial Construction", href: "/services/commercial-construction" },
+  { title: "Renovation & Remodeling", href: "/services/renovation" },
+  { title: "Interior Design", href: "/services/interior-design" },
+  { title: "Project Management", href: "/services/project-management" },
+  { title: "3D Design & Visualization", href: "/services/3d-design" },
 ];
 
 export function MarketSectors() {
   return (
-    <section className="market-sectors relative overflow-hidden py-14 sm:py-16 lg:py-20">
+    <section className="market-sectors relative overflow-hidden py-14 sm:py-16 lg:py-20" id="services">
       <img
         className="market-bg"
-        src="/pipeline.jpg"
-        alt="industrial background"
+        src="/whatwedo.jpg"
+        alt="modern architectural design background"
         aria-hidden="true"
       />
 
       <div className="relative z-10 w-full px-6 lg:px-10 xl:px-16">
         <div className="grid gap-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,2fr)] lg:gap-12">
           <div className="lg:pr-4">
-            <h3 className="text-lg font-bold text-white">OUR SERVICES</h3>
-            <div className="mt-3 h-1 w-10 bg-red" />
+            <span className="text-xs font-bold uppercase tracking-[0.2em] text-gold">
+              WHAT WE DO
+            </span>
+            <h2 className="mt-3 text-3xl font-extrabold tracking-tight text-white sm:text-4xl lg:text-5xl leading-tight">
+              Our Construction Services
+            </h2>
             <p className="mt-6 max-w-md text-white/90">
-              Delivering Outstanding Quality — our expertise spans oil & gas, electricity & power, procurement solutions, and technical manpower services.
+              From initial concept to final handover — we offer comprehensive construction and design services tailored to your vision.
             </p>
             <a
               className="mt-6 inline-flex items-center rounded-full bg-red px-5 py-2.5 text-sm font-semibold text-white shadow-sm shadow-red/20 transition hover:bg-red-hover"
               href="/services"
             >
-              View Services
+              Explore All Services
             </a>
           </div>
 
@@ -41,73 +42,57 @@ export function MarketSectors() {
               {SERVICES.map((svc) => {
                 const renderIcon = (name: string) => {
                   switch (name) {
-                    case "Well Services":
+                    case "Luxury Residential Construction":
                       return (
                         <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
-                          <path d="M12 2v6" />
-                          <path d="M8 8h8v10H8z" />
-                          <path d="M9 20h6" />
+                          <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+                          <polyline points="9 22 9 12 15 12 15 22" />
                         </svg>
                       );
-                    case "Valves Supply":
+                    case "Commercial Construction":
                       return (
                         <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
-                          <circle cx="12" cy="12" r="3" />
-                          <path d="M12 2v3" />
-                          <path d="M12 19v3" />
-                          <path d="M2 12h3" />
-                          <path d="M19 12h3" />
+                          <rect x="4" y="2" width="16" height="20" rx="2" ry="2" />
+                          <path d="M9 22v-4h6v4" />
+                          <path d="M8 6h.01" />
+                          <path d="M16 6h.01" />
+                          <path d="M12 6h.01" />
+                          <path d="M12 10h.01" />
+                          <path d="M12 14h.01" />
+                          <path d="M16 10h.01" />
+                          <path d="M16 14h.01" />
+                          <path d="M8 10h.01" />
+                          <path d="M8 14h.01" />
                         </svg>
                       );
-                    case "NDT Services":
+                    case "Renovation & Remodeling":
                       return (
                         <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
-                          <circle cx="11" cy="11" r="6" />
-                          <path d="M21 21l-4.35-4.35" />
+                          <path d="M14 14.76V3.5a1.5 1.5 0 0 0-3 0v11.26a4.5 4.5 0 1 0 3 0z" />
                         </svg>
                       );
-                    case "Tank Cleaning & Rehabilitation":
+                    case "Interior Design":
                       return (
                         <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
-                          <rect x="3" y="7" width="18" height="10" rx="2" />
-                          <path d="M7 7v-2" />
-                          <path d="M17 7v-2" />
+                          <path d="M12 21a9 9 0 0 0 9-9H3a9 9 0 0 0 9 9z" />
+                          <path d="M12 21a9 9 0 0 1-9-9h18a9 9 0 0 1-9 9z" />
+                          <path d="M12 12v9" />
+                          <path d="M12 3v9" />
+                          <path d="M3 12h18" />
                         </svg>
                       );
-                    case "Technical Manpower Services":
+                    case "Project Management":
                       return (
                         <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
-                          <path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2" />
-                          <circle cx="12" cy="7" r="4" />
+                          <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
                         </svg>
                       );
-                    case "Procurement Solutions":
+                    case "3D Design & Visualization":
                       return (
                         <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
-                          <path d="M3 7h18v10H3z" />
-                          <path d="M16 3v4" />
-                          <path d="M8 3v4" />
-                        </svg>
-                      );
-                    case "Rig Provision Services":
-                      return (
-                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
-                          <path d="M3 21h18" />
-                          <path d="M6 3l6 9 6-9" />
-                        </svg>
-                      );
-                    case "Drilling Tools & Equipment":
-                      return (
-                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
-                          <path d="M3 21l6-6" />
-                          <path d="M14 10l7-7" />
-                          <path d="M7 14l3 3" />
-                        </svg>
-                      );
-                    case "Corrosion Monitoring Services":
-                      return (
-                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
-                          <path d="M12 2l3 7h7l-5.5 4 2 7L12 16l-6.5 4 2-7L2 9h7z" />
+                          <polygon points="12 2 2 7 12 12 22 7 12 2" />
+                          <polyline points="2 17 12 22 22 17" />
+                          <polyline points="2 12 12 17 22 12" />
                         </svg>
                       );
                     default:

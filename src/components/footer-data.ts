@@ -3,27 +3,29 @@ export const footerColumns = [
     title: "Quicklinks",
     links: [
       { label: "Home", href: "/" },
-      { label: "View Services", href: "#services" },
-      { label: "Latest Projects", href: "#projects" },
+      { label: "About", href: "#about" },
+      { label: "Services", href: "#services" },
+      { label: "Projects", href: "#projects" },
+      { label: "Testimonials", href: "#testimonials" },
       { label: "Contact", href: "#contact" },
     ],
   },
   {
     title: "Company",
     links: [
-      { label: "About Ashbard", href: "#about" },
+      { label: "About Us", href: "#about" },
+      { label: "Blog", href: "#blog" },
       { label: "Careers", href: "#careers" },
-      { label: "News", href: "#news" },
-      { label: "Investors", href: "#investors" },
+      { label: "Contact", href: "#contact" },
     ],
   },
   {
     title: "Services",
     links: [
-      { label: "Well Intervention", href: "#" },
-      { label: "Integrity Management", href: "#" },
-      { label: "Emergency Response", href: "#" },
-      { label: "Logistics Support", href: "#" },
+      { label: "Design Services", href: "#" },
+      { label: "Construction", href: "#" },
+      { label: "Project Management", href: "#" },
+      { label: "Consultation", href: "#" },
     ],
   },
   {

@@ -1,68 +1,165 @@
+"use client";
+
+import { useState } from "react";
+
+const SERVICES = ["Luxury Build", "Renovation", "Interior Design", "Commercial Fit-Out"];
+const BUDGETS = ["Under ₦20M", "₦20M - ₦50M", "₦50M - ₦100M", "₦100M+"];
+
 export function ContactSection() {
+  const [selectedService, setSelectedService] = useState("Luxury Build");
+  const [selectedBudget, setSelectedBudget] = useState("₦20M - ₦50M");
+
   return (
-    <section className="bg-cream py-20 text-[#0f172a]">
+    <section className="bg-[#f8f9fa] py-20 lg:py-32 text-navy" id="contact">
       <div className="w-full px-6 lg:px-10 xl:px-16">
-        <div className="mb-10 text-center">
-          <div className="mt-6">
-            <h2 className="text-3xl font-bold tracking-[-0.02em] text-[#0f172a]">
-              Contact Us
-            </h2>
-            <span className="mt-3 block h-1 w-14 bg-red mx-auto" />
-          </div>
-        </div>
+        <div className="grid gap-16 lg:grid-cols-[45%_55%] max-w-full mx-auto">
+          
+          {/* Left Side: Immersive Contact & Office Details */}
+          <div className="flex flex-col justify-between">
+            <div>
+              <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#1F2B96]">
+                START YOUR PROJECT
+              </span>
+              <h2 className="mt-3 text-4xl font-extrabold tracking-tight text-navy sm:text-5xl lg:text-6xl leading-tight">
+                Let's construct <br />
+                something <br />
+                extraordinary.
+              </h2>
+              <p className="mt-6 max-w-md text-base leading-relaxed text-slate-600">
+                Have a project in mind? Or want to consult about spaces, material estimates, and design options? Tell us your details and let's get building.
+              </p>
+            </div>
 
-        <div className="grid gap-8 lg:grid-cols-[1.2fr_0.8fr]">
-          <div className="rounded-[24px] border border-[#d7d1c4] bg-white p-10 shadow-[0_24px_60px_rgba(15,23,42,0.08)]">
-            <div className="space-y-6">
-              <div>
-                <h3 className="text-xl font-semibold text-[#0f172a]">Office</h3>
-                <p className="mt-3 text-[#475569]">
-                  18, Chief Nwuke Street, Trans Amadi, Port Harcourt, Nigeria
-                </p>
+            {/* Premium Contact Cards */}
+            <div className="mt-12 space-y-6 lg:mt-0">
+              <div className="group rounded-2xl border border-slate-200/80 bg-white p-6 transition-all duration-300 hover:border-[#1F2B96] hover:shadow-lg hover:shadow-slate-900/5">
+                <span className="text-xs font-bold uppercase tracking-wider text-slate-400">HQ Office</span>
+                <p className="mt-2 text-base font-bold text-navy">27a Dele Adedeji, Lekki Phase 1, Lagos, Nigeria</p>
               </div>
-              <div>
-                <h3 className="text-xl font-semibold text-[#0f172a]">Email</h3>
-                <p className="mt-3 text-[#475569]">info@ashbardenergy.com</p>
-              </div>
-              <div>
-                <h3 className="text-xl font-semibold text-[#0f172a]">Phone</h3>
-                <p className="mt-3 text-[#475569]">+234-908-142-0853</p>
+
+              <div className="grid gap-4 sm:grid-cols-2">
+                <a
+                  href="mailto:info@ourhomefixer.com"
+                  className="group rounded-2xl border border-slate-200/80 bg-white p-6 transition-all duration-300 hover:border-[#1F2B96] hover:shadow-lg hover:shadow-slate-900/5"
+                >
+                  <span className="text-xs font-bold uppercase tracking-wider text-slate-400">Direct Email</span>
+                  <p className="mt-2 text-base font-bold text-navy group-hover:text-[#1F2B96] transition-colors">
+                    info@ourhomefixer.com
+                  </p>
+                </a>
+
+                <a
+                  href="tel:+2347057189327"
+                  className="group rounded-2xl border border-slate-200/80 bg-white p-6 transition-all duration-300 hover:border-[#1F2B96] hover:shadow-lg hover:shadow-slate-900/5"
+                >
+                  <span className="text-xs font-bold uppercase tracking-wider text-slate-400">Phone Consultation</span>
+                  <p className="mt-2 text-base font-bold text-navy group-hover:text-[#1F2B96] transition-colors">
+                    +234 705 718 9327
+                  </p>
+                </a>
               </div>
             </div>
           </div>
 
-          <form className="space-y-5 rounded-[24px] border border-[#d7d1c4] bg-white p-10 shadow-[0_24px_60px_rgba(15,23,42,0.08)]">
-            <div>
-              <label className="block text-sm font-semibold text-[#334155]">Name</label>
-              <input
-                type="text"
-                className="mt-2 w-full rounded-2xl border border-[#c9c2b5] bg-[#f8f5ef] px-4 py-3 text-[#0f172a] outline-none transition focus:border-red focus:ring-2 focus:ring-red/10"
-                placeholder="Your name"
-              />
-            </div>
-            <div>
-              <label className="block text-sm font-semibold text-[#334155]">Email</label>
-              <input
-                type="email"
-                className="mt-2 w-full rounded-2xl border border-[#c9c2b5] bg-[#f8f5ef] px-4 py-3 text-[#0f172a] outline-none transition focus:border-red focus:ring-2 focus:ring-red/10"
-                placeholder="you@example.com"
-              />
-            </div>
-            <div>
-              <label className="block text-sm font-semibold text-[#334155]">Message</label>
-              <textarea
-                rows={5}
-                className="mt-2 w-full rounded-2xl border border-[#c9c2b5] bg-[#f8f5ef] px-4 py-3 text-[#0f172a] outline-none transition focus:border-red focus:ring-2 focus:ring-red/10"
-                placeholder="Tell us about your project"
-              />
-            </div>
-            <button
-              type="submit"
-              className="inline-flex w-full items-center justify-center rounded-full bg-[#0f172a] px-6 py-3 text-sm font-semibold text-cream transition hover:bg-red"
-            >
-              Send Message
-            </button>
-          </form>
+          {/* Right Side: Interactive Project Planner Form */}
+          <div className="rounded-3xl border border-slate-200/60 bg-white p-8 shadow-2xl shadow-slate-900/5 sm:p-12">
+            <h3 className="text-2xl font-bold text-navy mb-8">Tell us about your project</h3>
+
+            <form className="space-y-8">
+              {/* Sleek Line Inputs */}
+              <div className="grid gap-6 sm:grid-cols-2">
+                <div className="relative">
+                  <input
+                    type="text"
+                    required
+                    placeholder="Your Name *"
+                    className="w-full border-b border-slate-200 py-3 text-sm text-navy placeholder-slate-400 outline-none transition focus:border-[#1F2B96]"
+                  />
+                </div>
+                <div className="relative">
+                  <input
+                    type="email"
+                    required
+                    placeholder="Email Address *"
+                    className="w-full border-b border-slate-200 py-3 text-sm text-navy placeholder-slate-400 outline-none transition focus:border-[#1F2B96]"
+                  />
+                </div>
+              </div>
+
+              {/* Service Chip Selector */}
+              <div>
+                <span className="text-xs font-bold uppercase tracking-wider text-slate-400 block mb-3">
+                  What service are you looking for?
+                </span>
+                <div className="flex flex-wrap gap-2.5">
+                  {SERVICES.map((service) => (
+                    <button
+                      key={service}
+                      type="button"
+                      onClick={() => setSelectedService(service)}
+                      className={`rounded-full px-5 py-2 text-xs font-semibold border transition-all duration-200 ${
+                        selectedService === service
+                          ? "border-[#1F2B96] bg-[#1F2B96] text-white shadow-sm"
+                          : "border-slate-200 text-slate-600 hover:border-slate-300"
+                      }`}
+                    >
+                      {service}
+                    </button>
+                  ))}
+                </div>
+              </div>
+
+              {/* Budget Selector */}
+              <div>
+                <span className="text-xs font-bold uppercase tracking-wider text-slate-400 block mb-3">
+                  Estimated Project Budget
+                </span>
+                <div className="flex flex-wrap gap-2.5">
+                  {BUDGETS.map((budget) => (
+                    <button
+                      key={budget}
+                      type="button"
+                      onClick={() => setSelectedBudget(budget)}
+                      className={`rounded-full px-5 py-2 text-xs font-semibold border transition-all duration-200 ${
+                        selectedBudget === budget
+                          ? "border-[#1F2B96] bg-[#1F2B96] text-white shadow-sm"
+                          : "border-slate-200 text-slate-600 hover:border-slate-300"
+                      }`}
+                    >
+                      {budget}
+                    </button>
+                  ))}
+                </div>
+              </div>
+
+              {/* Description */}
+              <div className="relative">
+                <textarea
+                  rows={4}
+                  placeholder="Tell us about the project goals, requirements, or timeline..."
+                  className="w-full border-b border-slate-200 py-3 text-sm text-navy placeholder-slate-400 outline-none transition focus:border-[#1F2B96] resize-none"
+                />
+              </div>
+
+              {/* Submit Button */}
+              <button
+                type="submit"
+                className="group relative flex w-full items-center justify-center gap-2 overflow-hidden rounded-full bg-[#1F2B96] py-4 text-sm font-semibold text-white shadow-lg shadow-blue-900/10 transition-all duration-300 hover:bg-[#172173] hover:-translate-y-0.5"
+              >
+                Send Project Request
+                <svg
+                  className="h-4 w-4 transition-transform group-hover:translate-x-1"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                >
+                  <path strokeLinecap="round" strokeLinejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                </svg>
+              </button>
+            </form>
+          </div>
+
         </div>
       </div>
     </section>

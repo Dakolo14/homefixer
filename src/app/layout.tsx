@@ -1,17 +1,25 @@
 import type { Metadata } from "next";
-import { Bai_Jamjuree } from "next/font/google";
+import { Geist } from "next/font/google";
 import "./globals.css";
 
-const baiJamjuree = Bai_Jamjuree({
-  variable: "--font-bai-jamjuree",
+const geist = Geist({
+  variable: "--font-geist",
   subsets: ["latin"],
-  weight: ["300", "400", "500"],
 });
 
 export const metadata: Metadata = {
-  title: "Ashbard Energy | Engineering Excellence",
+  title: "OurHomeFixer | Luxury Construction & Interior Design",
   description:
-    "Premium well services, NDT, and pipeline support for Africa's leading energy operators.",
+    "Luxury Construction · Renovation · Interior Design. Lagos & Nationwide.",
+  icons: {
+    icon: [
+      { url: "/favicon/favicon-32x32.png", sizes: "32x32", type: "image/png" },
+      { url: "/favicon/favicon-16x16.png", sizes: "16x16", type: "image/png" },
+      { url: "/favicon/favicon.ico" }
+    ],
+    apple: "/favicon/apple-touch-icon.png",
+  },
+  manifest: "/favicon/site.webmanifest",
 };
 
 export default function RootLayout({
@@ -20,7 +28,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${baiJamjuree.variable} h-full antialiased overflow-x-hidden`}>
+    <html lang="en" className={`${geist.variable} h-full antialiased overflow-x-hidden`}>
       <body className="min-h-full w-screen max-w-full overflow-x-hidden">{children}</body>
     </html>
   );

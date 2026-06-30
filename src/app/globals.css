@@ -1,24 +1,34 @@
 @import "tailwindcss";
 
 :root {
+  --primary: #1F2B96;
+  --primary-hover: #172173;
+  --gold: #D4AF37;
+  --gold-hover: #B89028;
   --navy: #0f172a;
   --navy-deep: #0a1628;
-  --red: #d32f2f;
-  --red-hover: #b71c1c;
   --cream: #f8f9fa;
   --gray-light: #94a3b8;
   --gray-muted: #64748b;
+  
+  /* Fallback aliases to preserve existing bg-red / text-red mappings */
+  --red: var(--primary);
+  --red-hover: var(--primary-hover);
 }
 
 @theme inline {
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-gold: var(--gold);
+  --color-gold-hover: var(--gold-hover);
+  --color-red: var(--primary);
+  --color-red-hover: var(--primary-hover);
   --color-navy: var(--navy);
   --color-navy-deep: var(--navy-deep);
-  --color-red: var(--red);
-  --color-red-hover: var(--red-hover);
   --color-cream: var(--cream);
   --color-gray-light: var(--gray-light);
   --color-gray-muted: var(--gray-muted);
-  --font-sans: var(--font-bai-jamjuree);
+  --font-sans: var(--font-geist);
 }
 
 html, body {
@@ -34,7 +44,7 @@ body {
   min-height: 100vh;
   background: var(--cream);
   color: var(--navy);
-  font-family: var(--font-bai-jamjuree), system-ui, sans-serif;
+  font-family: var(--font-geist), system-ui, sans-serif;
 }
 
 main {
@@ -124,8 +134,8 @@ main {
   /* individual service cell visuals handled via tailwind classes; keep minimal here */
 }
 
-/* utility for small orange underline used in heading */
-.underline-accent { width: 40px; height: 4px; background: var(--red); display:block }
+/* utility for small gold underline used in heading */
+.underline-accent { width: 40px; height: 4px; background: var(--gold); display:block }
 
 /* Footer display headline — thin weight + glossy stroke */
 .footer-display-text {

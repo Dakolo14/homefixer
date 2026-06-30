@@ -55,81 +55,77 @@ function ComplianceBadge({
 
 export function Footer() {
   return (
-    <footer className="relative z-10 mt-8 w-full overflow-hidden rounded-t-[2.5rem] bg-[#0f172a] text-cream 2xl:rounded-t-[3rem]">
-      <div className="px-6 py-14 lg:px-10 lg:py-20 xl:px-16">
-        <div className="grid grid-cols-2 gap-x-10 gap-y-12 sm:grid-cols-4 lg:gap-y-14">
-          {footerColumns.map((col) => (
-            <div key={col.title}>
-              <h3 className="text-sm font-bold tracking-wide text-cream">{col.title}</h3>
-              <ul className="mt-5 space-y-3.5">
-                {col.links.map((link) => (
-                  <li key={link.label}>
-                    <FooterLink label={link.label} href={link.href} />
-                  </li>
-                ))}
-              </ul>
-            </div>
-          ))}
-        </div>
-
-        <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-2 border-t border-cream/10 pt-4">
-          {footerMoreLinks.map((link) => (
-            <a
-              key={link.label}
-              href={link.href}
-              className="text-sm font-semibold text-cream/50 transition-colors hover:text-red"
-            >
-              {link.label} →
-            </a>
-          ))}
-        </div>
-
-        <div className="mt-4 flex flex-col gap-8 border-t border-cream/10 pt-8 lg:flex-row lg:items-end lg:justify-between lg:gap-12">
-          <div className="w-full max-w-xl">
-            <h3 className="text-lg font-bold text-cream">Subscribe</h3>
-            <p className="mt-2 text-sm text-cream/60">
-              Stay up to date with project updates and security research.
+    <footer className="relative z-10 mt-8 w-full overflow-hidden rounded-t-[2.5rem] bg-[#0f172a] text-cream 2xl:rounded-t-[3rem]" id="footer">
+      <div className="px-6 py-16 lg:px-10 lg:py-24 xl:px-16">
+        
+        {/* Main Footer Content */}
+        <div className="grid gap-12 sm:grid-cols-2 lg:grid-cols-[1.5fr_1fr_1fr_1.2fr]">
+          
+          {/* Brand Info Column */}
+          <div className="space-y-6">
+            <Logo variant="light" />
+            <p className="text-sm text-cream/70 leading-relaxed max-w-sm">
+              OurHomeFixer Limited is a premier construction, renovation, and interior design firm. We transform spaces with uncompromising precision, premium materials, and master craftsmanship.
             </p>
-            <form className="mt-6 flex w-full items-center rounded-full border border-cream/20 bg-[#111827] p-1.5 pl-5 focus-within:border-red/40">
-              <label htmlFor="footer-email" className="sr-only">
-                Email address
-              </label>
-              <input
-                id="footer-email"
-                type="email"
-                name="email"
-                required
-                placeholder="Email*"
-                className="min-w-0 flex-1 bg-transparent text-sm text-cream placeholder:text-cream/40 focus:outline-none"
-              />
-              <button
-                type="submit"
-                className="shrink-0 rounded-full bg-cream px-5 py-2.5 text-sm font-semibold text-[#0f172a] transition-colors hover:bg-red hover:text-cream"
-              >
-                Subscribe
-              </button>
-            </form>
+            <div className="text-xs text-cream/50 space-y-1">
+              <p>RC: 6871452</p>
+              <p>© 2026 Ourhomefixer Limited. All rights reserved.</p>
+            </div>
           </div>
 
-          <div className="flex flex-wrap items-center gap-6 lg:justify-end">
-            {['LinkedIn', 'YouTube', 'X'].map((network) => (
-              <a
-                key={network}
-                href="#"
-                className="text-sm font-semibold text-cream/70 transition-colors hover:text-red"
-              >
-                {network}
-              </a>
-            ))}
+          {/* Quicklinks Column */}
+          <div>
+            <h3 className="text-xs font-bold uppercase tracking-widest text-gold mb-5">Quick Links</h3>
+            <ul className="space-y-3">
+              {footerColumns[0].links.map((link) => (
+                <li key={link.label}>
+                  <FooterLink label={link.label} href={link.href} />
+                </li>
+              ))}
+            </ul>
           </div>
+
+          {/* Services Column */}
+          <div>
+            <h3 className="text-xs font-bold uppercase tracking-widest text-gold mb-5">Services</h3>
+            <ul className="space-y-3">
+              {footerColumns[2].links.map((link) => (
+                <li key={link.label}>
+                  <FooterLink label={link.label} href={link.href} />
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          {/* Trust, Contact & Compliance Column */}
+          <div className="space-y-6">
+            <div>
+              <h3 className="text-xs font-bold uppercase tracking-widest text-gold mb-5">Get In Touch</h3>
+              <p className="text-sm text-cream/80">27a Dele Adedeji, Lekki Phase 1, Lagos</p>
+              <p className="mt-2 text-sm font-bold text-white">+234 (0) 705-718-9327</p>
+              <p className="text-xs text-cream/60">info@ourhomefixer.com</p>
+            </div>
+
+            <div className="border-t border-white/10 pt-6">
+              <h4 className="text-xs font-bold uppercase tracking-widest text-cream mb-4">Registration & Trust</h4>
+              <div className="flex flex-col gap-3">
+                {complianceBadges.map((badge) => (
+                  <ComplianceBadge key={badge.name} name={badge.name} status={badge.status} variant={badge.variant as any} />
+                ))}
+              </div>
+            </div>
+          </div>
+
         </div>
 
-
+        {/* Giant branding text at bottom */}
         <div
           className="pointer-events-none relative -mx-6 mt-16 select-none overflow-hidden pb-6 pt-8 sm:-mx-10 sm:mt-20 sm:pb-10"
           aria-hidden="true"
         >
-          <p className="footer-display-text">ASHBARD ENERGY</p>
+          <p className="footer-display-text text-center text-xl md:text-3xl font-black text-white/5 tracking-widest uppercase">
+            OURHOMEFIXER LIMITED
+          </p>
         </div>
       </div>
     </footer>
